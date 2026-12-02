@@ -4,6 +4,7 @@ scratch/
 *.aux
 *.bbl
 *.blg
+*.brf
 *.idx
 *.ilg
 *.ind
